@@ -1,322 +1,269 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="FlowAI — AI-powered productivity workspace for tasks, planning, analytics and automation.">
-  <meta name="theme-color" content="#08090d">
-  <title>FlowAI — Work smarter. Finish more.</title>
+  <meta name="description" content="FlowTask — современная SaaS-платформа для управления задачами, проектами и командной работой.">
+  <meta name="theme-color" content="#f8fafc">
+  <meta property="og:title" content="FlowTask — Управляйте задачами и работайте эффективнее">
+  <meta property="og:description" content="Современная SaaS-платформа для управления задачами, проектами и командной работой.">
+  <meta property="og:type" content="website">
+  <title>FlowTask — Управляйте задачами и работайте эффективнее</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="site-noise" aria-hidden="true"></div>
-  <div class="ambient ambient-one" aria-hidden="true"></div>
-  <div class="ambient ambient-two" aria-hidden="true"></div>
-
-  <header class="navbar" id="navbar">
-    <div class="container nav-inner">
-      <a class="brand" href="#top" aria-label="FlowAI home">
-        <span class="brand-mark"><span></span></span>
-        <span>FlowAI</span>
+  <header class="site-header" id="header">
+    <div class="container nav-wrap">
+      <a class="logo" href="#top" aria-label="FlowTask — на главную">
+        <span class="logo-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span>FlowTask</span>
       </a>
 
-      <nav class="desktop-nav" aria-label="Primary navigation">
-        <a href="#features">Product</a>
-        <a href="#features">Features</a>
-        <a href="#pricing">Pricing</a>
-        <a href="#reviews">Reviews</a>
+      <nav class="desktop-nav" aria-label="Основная навигация">
+        <a href="#features">Возможности</a>
+        <a href="#benefits">Преимущества</a>
+        <a href="#pricing">Тарифы</a>
         <a href="#faq">FAQ</a>
       </nav>
 
       <div class="nav-actions">
-        <a class="login-link" href="#cta">Log in</a>
-        <a class="button button-small button-primary" href="#cta">Get started</a>
+        <button class="btn btn-ghost login-btn" type="button">Войти</button>
+        <a class="btn btn-primary" href="#pricing">Попробовать бесплатно</a>
       </div>
 
-      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
-        <span></span><span></span>
+      <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
       </button>
     </div>
 
-    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
-      <a href="#features">Product</a>
-      <a href="#features">Features</a>
-      <a href="#pricing">Pricing</a>
-      <a href="#reviews">Reviews</a>
+    <nav class="mobile-menu" id="mobile-menu" aria-label="Мобильная навигация">
+      <a href="#features">Возможности</a>
+      <a href="#benefits">Преимущества</a>
+      <a href="#pricing">Тарифы</a>
       <a href="#faq">FAQ</a>
-      <a href="#cta">Get started <span>↗</span></a>
-    </div>
+      <a href="#pricing" class="btn btn-primary">Попробовать бесплатно</a>
+    </nav>
   </header>
 
   <main id="top">
     <section class="hero section">
-      <div class="hero-grid" aria-hidden="true"></div>
-      <div class="container hero-content">
-        <div class="eyebrow reveal">
-          <span class="status-dot"></span>
-          AI-powered productivity
+      <div class="hero-grid container">
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><span class="status-dot"></span> Новый уровень командной продуктивности</div>
+          <h1>Управляйте задачами.<br><span>Достигайте большего.</span></h1>
+          <p class="hero-text">FlowTask помогает командам организовывать проекты, контролировать задачи и достигать целей быстрее — в одном удобном пространстве.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="#pricing">Попробовать бесплатно <span>→</span></a>
+            <a class="btn btn-secondary btn-lg" href="#features"><span class="play-icon">▶</span> Посмотреть возможности</a>
+          </div>
+          <div class="hero-trust">
+            <span>✓ Без банковской карты</span>
+            <span>✓ 14 дней бесплатно</span>
+            <span>✓ Настройка за 2 минуты</span>
+          </div>
         </div>
 
-        <h1 class="hero-title reveal delay-1">Work smarter.<br><span>Finish more.</span></h1>
-        <p class="hero-copy reveal delay-2">FlowAI combines tasks, AI automation and productivity analytics into one simple workspace.</p>
-
-        <div class="hero-actions reveal delay-3">
-          <a class="button button-primary" href="#cta">Start for free <span>↗</span></a>
-          <a class="button button-ghost" href="#features">Explore features <span>↓</span></a>
-        </div>
-
-        <div class="hero-product reveal delay-4" id="heroProduct">
-          <div class="product-glow"></div>
+        <div class="hero-visual reveal reveal-delay">
+          <div class="orb orb-one"></div>
+          <div class="orb orb-two"></div>
           <div class="dashboard-window">
-            <div class="window-topbar">
+            <div class="window-top">
               <div class="window-dots"><i></i><i></i><i></i></div>
-              <span class="window-title">FlowAI / Today</span>
-              <div class="window-date">Thursday, Aug 13</div>
+              <span class="window-title">FlowTask / Overview</span>
+              <div class="window-user">NS</div>
             </div>
-            <div class="dashboard-body">
-              <aside class="dashboard-sidebar">
-                <div class="side-profile"><span class="avatar avatar-purple">A</span><strong>Alex</strong></div>
-                <div class="side-nav active"><span>◈</span> Today</div>
-                <div class="side-nav"><span>□</span> Tasks</div>
-                <div class="side-nav"><span>◷</span> Analytics</div>
-                <div class="side-nav"><span>✦</span> AI Assistant</div>
-                <div class="side-spacer"></div>
-                <div class="side-nav"><span>⚙</span> Settings</div>
+            <div class="dash-body">
+              <aside class="dash-sidebar">
+                <div class="mini-brand"><span class="mini-mark"></span> FlowTask</div>
+                <div class="side-label">WORKSPACE</div>
+                <div class="side-link active"><span>▦</span> Overview</div>
+                <div class="side-link"><span>✓</span> My tasks <b>8</b></div>
+                <div class="side-link"><span>◫</span> Projects</div>
+                <div class="side-link"><span>◷</span> Calendar</div>
+                <div class="side-label side-label-bottom">TEAM</div>
+                <div class="team-row"><span class="avatar a1">AK</span> Alex Kim</div>
+                <div class="team-row"><span class="avatar a2">MS</span> Maria S.</div>
+                <div class="team-row"><span class="avatar a3">JD</span> James D.</div>
               </aside>
-
-              <div class="dashboard-main">
-                <div class="dashboard-heading">
-                  <div>
-                    <span class="mini-label">THURSDAY</span>
-                    <h3>Good morning, Alex.</h3>
+              <div class="dash-main">
+                <div class="dash-heading">
+                  <div><small>Monday, August 17</small><h3>Good morning, Nikita 👋</h3></div>
+                  <button class="icon-btn" aria-label="Уведомления">⌁</button>
+                </div>
+                <div class="metric-grid">
+                  <div class="metric-card"><span>Completed</span><strong>24</strong><em>+18.4%</em><div class="metric-line"><i style="width:72%"></i></div></div>
+                  <div class="metric-card"><span>In progress</span><strong>12</strong><em>+4.8%</em><div class="metric-line purple"><i style="width:51%"></i></div></div>
+                  <div class="metric-card"><span>Team focus</span><strong>86%</strong><em>+12.1%</em><div class="metric-line dark"><i style="width:86%"></i></div></div>
+                </div>
+                <div class="dash-columns">
+                  <div class="task-panel">
+                    <div class="panel-head"><strong>Today’s tasks</strong><span>View all →</span></div>
+                    <div class="task"><span class="check checked">✓</span><div><b>Finalize landing page</b><small>Design · 10:30</small></div><span class="tag done">Done</span></div>
+                    <div class="task"><span class="check"></span><div><b>Review product roadmap</b><small>Product · 13:00</small></div><span class="tag progress">Progress</span></div>
+                    <div class="task"><span class="check"></span><div><b>Prepare weekly report</b><small>Analytics · 16:30</small></div><span class="tag review">Review</span></div>
                   </div>
-                  <div class="score-pill"><span></span>82% productivity</div>
+                  <div class="progress-panel">
+                    <div class="panel-head"><strong>Weekly progress</strong><span>⌄</span></div>
+                    <div class="chart">
+                      <div class="chart-bars"><i style="height:38%"></i><i style="height:55%"></i><i style="height:47%"></i><i style="height:72%"></i><i style="height:63%"></i><i style="height:88%"></i><i style="height:76%"></i></div>
+                      <div class="chart-labels"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div>
+                    </div>
+                  </div>
                 </div>
-
-                <div class="stat-row">
-                  <div class="mini-stat"><span>Open tasks</span><strong>12</strong><small>↓ 3 from yesterday</small></div>
-                  <div class="mini-stat"><span>Focus time</span><strong>4h 20m</strong><small>↑ 18% this week</small></div>
-                  <div class="mini-stat"><span>Completed</span><strong>8</strong><small>67% of today's plan</small></div>
-                </div>
-
-                <div class="task-panel">
-                  <div class="panel-title"><strong>Today's tasks</strong><button aria-label="Add task">+</button></div>
-                  <div class="task-item done"><span class="check">✓</span><div><strong>Design landing page</strong><small>Deep work · 45 min</small></div><em>09:00</em></div>
-                  <div class="task-item done"><span class="check">✓</span><div><strong>Review analytics</strong><small>Product · 25 min</small></div><em>11:30</em></div>
-                  <div class="task-item"><span class="check"></span><div><strong>Prepare presentation</strong><small>Planning · 60 min</small></div><em>14:00</em></div>
-                  <div class="task-item"><span class="check"></span><div><strong>Team meeting</strong><small>Collaboration · 30 min</small></div><em>16:30</em></div>
-                </div>
-              </div>
-
-              <div class="ai-card">
-                <div class="ai-card-top"><span class="ai-icon">✦</span><span>AI suggestion</span><span class="ai-live">LIVE</span></div>
-                <h4>Optimize your day?</h4>
-                <p>Move 3 low-priority tasks to tomorrow and protect your deep-work block.</p>
-                <div class="ai-suggestion"><span>✦</span><div><strong>Better focus window</strong><small>09:00 — 11:00</small></div></div>
-                <div class="ai-buttons"><button class="button button-primary button-tiny">Apply</button><button class="button button-ghost button-tiny">Dismiss</button></div>
               </div>
             </div>
           </div>
-          <div class="floating-chip chip-one"><span class="chip-icon">✓</span><div><strong>Task completed</strong><small>2 min ago</small></div></div>
-          <div class="floating-chip chip-two"><span class="chip-icon spark">✦</span><div><strong>AI saved 42 min</strong><small>This week</small></div></div>
+          <div class="float-card float-card-one"><span class="float-icon">✓</span><div><b>Task completed</b><small>Landing page • just now</small></div></div>
+          <div class="float-card float-card-two"><div class="ring">86%</div><div><b>Team focus</b><small>↑ 12.1% this week</small></div></div>
         </div>
       </div>
+      <div class="hero-grid-glow"></div>
     </section>
 
-    <section class="logos section-sm">
+    <section class="logos-section section-sm reveal">
       <div class="container">
-        <p class="muted-label reveal">Trusted by modern teams</p>
-        <div class="logo-row reveal delay-1"><span>NOVA</span><span>LUMA</span><span>ARC</span><span>VERTEX</span><span>NORTH</span></div>
+        <p class="section-kicker">FlowTask уже помогает командам работать эффективнее</p>
+        <div class="logo-cloud"><span>Nova</span><span>vertex<span class="logo-dot">.</span></span><span>Lumio</span><span>ORBIT</span><span>Nexa</span></div>
       </div>
     </section>
 
-    <section class="section features-section" id="features">
+    <section class="section features" id="features">
       <div class="container">
         <div class="section-heading reveal">
-          <span class="section-kicker">01 / FEATURES</span>
-          <h2>Everything you need<br>to stay <span>ahead.</span></h2>
-          <p>One workspace for tasks, planning, automation and insights.</p>
+          <span class="eyebrow">Возможности</span>
+          <h2>Всё необходимое для<br><span>продуктивной работы</span></h2>
+          <p>Соберите рабочий процесс в одном месте и перестаньте переключаться между десятками инструментов.</p>
         </div>
-
         <div class="feature-grid">
-          <article class="feature-card feature-large reveal">
-            <div class="feature-visual ai-visual">
-              <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
-              <div class="visual-core">✦</div>
-              <span class="visual-node node-a">Summarize</span><span class="visual-node node-b">Prioritize</span><span class="visual-node node-c">Plan</span>
+          <article class="feature-card reveal"><div class="feature-icon">✓</div><h3>Управление задачами</h3><p>Создавайте, распределяйте и контролируйте задачи без лишней сложности.</p><a href="#benefits">Подробнее <span>→</span></a></article>
+          <article class="feature-card reveal"><div class="feature-icon">◎</div><h3>Командная работа</h3><p>Работайте вместе с командой в реальном времени и держите контекст рядом.</p><a href="#benefits">Подробнее <span>→</span></a></article>
+          <article class="feature-card reveal"><div class="feature-icon">⌁</div><h3>Аналитика</h3><p>Отслеживайте прогресс и эффективность проектов с понятными показателями.</p><a href="#benefits">Подробнее <span>→</span></a></article>
+          <article class="feature-card reveal"><div class="feature-icon">◔</div><h3>Уведомления</h3><p>Получайте важные уведомления и не пропускайте дедлайны.</p><a href="#benefits">Подробнее <span>→</span></a></article>
+          <article class="feature-card reveal"><div class="feature-icon">⌘</div><h3>Интеграции</h3><p>Подключайте необходимые сервисы и инструменты в привычный workflow.</p><a href="#benefits">Подробнее <span>→</span></a></article>
+          <article class="feature-card reveal"><div class="feature-icon">◇</div><h3>Безопасность</h3><p>Ваши данные защищены современными технологиями и продуманным доступом.</p><a href="#benefits">Подробнее <span>→</span></a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section showcase" id="benefits">
+      <div class="container showcase-grid">
+        <div class="showcase-copy reveal">
+          <span class="eyebrow">Рабочее пространство</span>
+          <h2>Ваш рабочий процесс — <span>под контролем</span></h2>
+          <p>От первой идеи до финального результата. FlowTask объединяет задачи, аналитику, команду и календарь в едином визуальном пространстве.</p>
+          <ul class="check-list">
+            <li><span>✓</span><div><b>Единый центр управления</b><small>Все проекты и задачи всегда под рукой.</small></div></li>
+            <li><span>✓</span><div><b>Понятная аналитика</b><small>Видите прогресс без сложных отчётов.</small></div></li>
+            <li><span>✓</span><div><b>Фокус на результате</b><small>Меньше рутины — больше времени на важное.</small></div></li>
+          </ul>
+          <a class="btn btn-primary" href="#pricing">Попробовать FlowTask <span>→</span></a>
+        </div>
+
+        <div class="full-mockup reveal reveal-delay">
+          <div class="mock-sidebar">
+            <div class="mock-brand"><span class="mini-mark"></span></div>
+            <span class="mock-side active">▦</span><span class="mock-side">✓</span><span class="mock-side">◫</span><span class="mock-side">◷</span><span class="mock-side">⌁</span>
+          </div>
+          <div class="mock-content">
+            <div class="mock-top"><div><small>Workspace / Product</small><h3>Project overview</h3></div><div class="mock-actions"><span>⌕</span><span>♧</span><span class="avatar a1">AK</span></div></div>
+            <div class="mock-stats"><div><small>Tasks</small><b>148</b><em>↑ 12%</em></div><div><small>Completed</small><b>86%</b><em>↑ 8.2%</em></div><div><small>Members</small><b>24</b><em>+4 new</em></div><div><small>Due this week</small><b>18</b><em>3 today</em></div></div>
+            <div class="mock-main-grid">
+              <div class="mock-table">
+                <div class="mock-title"><b>Product roadmap</b><span>•••</span></div>
+                <div class="table-row head"><span>Task</span><span>Assignee</span><span>Status</span><span>Due</span></div>
+                <div class="table-row"><span><i class="tiny-check done"></i>Homepage redesign</span><span class="person"><i class="avatar a2">MS</i> Maria</span><span class="tag done">Done</span><span>Aug 18</span></div>
+                <div class="table-row"><span><i class="tiny-check"></i>Mobile navigation</span><span class="person"><i class="avatar a3">JD</i> James</span><span class="tag progress">Progress</span><span>Aug 20</span></div>
+                <div class="table-row"><span><i class="tiny-check"></i>Analytics dashboard</span><span class="person"><i class="avatar a1">AK</i> Alex</span><span class="tag review">Review</span><span>Aug 21</span></div>
+                <div class="table-row"><span><i class="tiny-check done"></i>API integration</span><span class="person"><i class="avatar a4">EL</i> Elena</span><span class="tag done">Done</span><span>Aug 22</span></div>
+              </div>
+              <div class="mini-chart-panel"><div class="mock-title"><b>Performance</b><span>7 days⌄</span></div><div class="big-chart"><svg viewBox="0 0 400 150" preserveAspectRatio="none" aria-label="График производительности"><path d="M0 125 C35 120 45 90 75 100 S110 125 140 78 S175 95 205 62 S250 85 280 42 S320 65 350 28 S375 40 400 18" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M0 125 C35 120 45 90 75 100 S110 125 140 78 S175 95 205 62 S250 85 280 42 S320 65 350 28 S375 40 400 18 V150 H0Z" fill="currentColor" opacity=".08"/></svg></div><div class="chart-caption"><b>+32.4%</b><span>vs. last week</span></div></div>
             </div>
-            <div class="feature-copy"><span class="feature-number">01</span><h3>AI Assistant</h3><p>Turn ideas into actionable tasks with AI.</p></div>
-          </article>
-
-          <article class="feature-card reveal delay-1">
-            <div class="feature-icon">✓</div><span class="feature-number">02</span><h3>Smart Tasks</h3><p>Organize your work with flexible priorities and deadlines.</p><div class="mini-bars"><i></i><i></i><i></i></div>
-          </article>
-          <article class="feature-card reveal delay-2">
-            <div class="feature-icon">◔</div><span class="feature-number">03</span><h3>Productivity Analytics</h3><p>Understand where your time actually goes.</p><div class="mini-chart"><i></i><i></i><i></i><i></i><i></i><i></i></div>
-          </article>
-          <article class="feature-card reveal">
-            <div class="feature-icon">◷</div><span class="feature-number">04</span><h3>Smart Planning</h3><p>Automatically build a realistic plan for your day.</p><div class="plan-lines"><i></i><i></i><i></i></div>
-          </article>
-          <article class="feature-card reveal delay-1">
-            <div class="feature-icon">◎</div><span class="feature-number">05</span><h3>Team Collaboration</h3><p>Work together without unnecessary meetings.</p><div class="people-stack"><span>A</span><span>M</span><span>J</span><span>+4</span></div>
-          </article>
-          <article class="feature-card feature-wide reveal delay-2">
-            <div class="automation-visual"><span>WHEN</span><b>New task created</b><i>→</i><span>FLOWAI</span><b>AI categorizes & plans</b><i>→</i><span>THEN</span><b>Schedule it</b></div>
-            <div class="feature-copy"><span class="feature-number">06</span><h3>Automations</h3><p>Let FlowAI handle repetitive workflows.</p></div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section ai-section">
-      <div class="container split-layout">
-        <div class="split-copy reveal">
-          <span class="section-kicker">02 / AI ASSISTANT</span>
-          <h2>Your AI<br><span>productivity partner.</span></h2>
-          <p>FlowAI analyzes your workload, priorities and deadlines to help you build a better day.</p>
-          <a class="text-link" href="#cta">Meet your AI <span>↗</span></a>
-        </div>
-        <div class="ai-assistant-card reveal delay-2">
-          <div class="assistant-header"><div class="assistant-brand"><span class="ai-icon">✦</span><div><strong>AI Assistant</strong><small>Personal productivity copilot</small></div></div><span class="online-dot"></span></div>
-          <div class="assistant-message"><span class="assistant-avatar">AI</span><div><small>Good morning, Alex.</small><p>You have <strong>7 tasks</strong> planned today.</p><p>Based on your schedule, I recommend:</p></div></div>
-          <div class="schedule">
-            <div><span>09:00</span><strong>Deep work</strong><i>Focus</i></div>
-            <div><span>11:30</span><strong>Emails</strong><i>Light</i></div>
-            <div><span>13:00</span><strong>Lunch</strong><i>Break</i></div>
-            <div><span>14:00</span><strong>Product review</strong><i>Focus</i></div>
           </div>
-          <button class="button button-primary full-width" id="optimizeButton">✦ Optimize my day</button>
-          <div class="toast" id="optimizeToast">Your schedule has been optimized.</div>
         </div>
       </div>
     </section>
 
-    <section class="section analytics-section" id="analytics">
+    <section class="stats-section section-sm">
+      <div class="container stats-grid">
+        <div class="stat reveal"><strong class="counter" data-target="98" data-suffix="%">0</strong><span>довольных пользователей</span></div>
+        <div class="stat reveal"><strong class="counter" data-target="2.4" data-suffix="M+">0</strong><span>выполненных задач</span></div>
+        <div class="stat reveal"><strong class="counter" data-target="45" data-suffix="K+">0</strong><span>активных пользователей</span></div>
+        <div class="stat reveal"><strong class="counter" data-target="32" data-suffix="%">0</strong><span>рост продуктивности</span></div>
+      </div>
+    </section>
+
+    <section class="section how-it-works">
       <div class="container">
-        <div class="section-heading centered reveal">
-          <span class="section-kicker">03 / ANALYTICS</span>
-          <h2>See your productivity <span>clearly.</span></h2>
-          <p>Turn your work patterns into useful signals, not vanity metrics.</p>
-        </div>
-
-        <div class="analytics-card reveal delay-1">
-          <div class="analytics-top">
-            <div><span class="mini-label">PRODUCTIVITY SCORE</span><div class="score-big">87% <span>↑ 14%</span></div><small>vs. previous week</small></div>
-            <div class="analytics-select">This week <span>⌄</span></div>
-          </div>
-          <div class="chart-wrap">
-            <svg class="chart" viewBox="0 0 900 300" role="img" aria-label="Productivity chart for Monday through Sunday">
-              <defs><linearGradient id="chartFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-opacity=".25"/><stop offset="1" stop-opacity="0"/></linearGradient></defs>
-              <g class="grid-lines"><line x1="0" y1="60" x2="900" y2="60"/><line x1="0" y1="130" x2="900" y2="130"/><line x1="0" y1="200" x2="900" y2="200"/></g>
-              <path class="chart-area" d="M20,218 C110,205 130,155 220,172 S315,125 390,145 S480,86 555,112 S645,80 720,103 S805,58 880,76 L880,260 L20,260 Z"></path>
-              <path class="chart-line" pathLength="1" d="M20,218 C110,205 130,155 220,172 S315,125 390,145 S480,86 555,112 S645,80 720,103 S805,58 880,76"></path>
-              <g class="chart-points"><circle cx="20" cy="218" r="4"/><circle cx="220" cy="172" r="4"/><circle cx="390" cy="145" r="4"/><circle cx="555" cy="112" r="4"/><circle cx="720" cy="103" r="4"/><circle cx="880" cy="76" r="4"/></g>
-            </svg>
-            <div class="chart-labels"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section steps-section">
-      <div class="container">
-        <div class="section-heading reveal"><span class="section-kicker">04 / HOW IT WORKS</span><h2>Simple <span>by design.</span></h2></div>
+        <div class="section-heading centered reveal"><span class="eyebrow">Простой старт</span><h2>Начните за <span>несколько минут</span></h2><p>Никакой сложной настройки. Создайте рабочее пространство и сразу приступайте к делу.</p></div>
         <div class="steps">
-          <div class="step reveal"><span class="step-number">01</span><div class="step-line"></div><span class="step-icon">＋</span><h3>Capture</h3><p>Add tasks in seconds.</p></div>
-          <div class="step reveal delay-1"><span class="step-number">02</span><div class="step-line"></div><span class="step-icon">✦</span><h3>Plan</h3><p>Let AI organize your priorities.</p></div>
-          <div class="step reveal delay-2"><span class="step-number">03</span><div class="step-line"></div><span class="step-icon">→</span><h3>Execute</h3><p>Focus on what actually matters.</p></div>
+          <div class="step reveal"><div class="step-number">01</div><div class="step-icon">✦</div><h3>Создайте аккаунт</h3><p>Зарегистрируйтесь бесплатно и создайте своё рабочее пространство.</p></div>
+          <div class="step-line"></div>
+          <div class="step reveal"><div class="step-number">02</div><div class="step-icon">＋</div><h3>Создайте проект</h3><p>Добавьте задачи, установите сроки и пригласите команду.</p></div>
+          <div class="step-line"></div>
+          <div class="step reveal"><div class="step-number">03</div><div class="step-icon">↗</div><h3>Начните работать</h3><p>Следите за прогрессом, управляйте приоритетами и достигайте целей.</p></div>
         </div>
       </div>
     </section>
 
-    <section class="section pricing-section" id="pricing">
+    <section class="section pricing" id="pricing">
       <div class="container">
-        <div class="section-heading centered reveal"><span class="section-kicker">05 / PRICING</span><h2>Simple pricing.<br><span>No surprises.</span></h2><p>Start free, upgrade when your workflow grows.</p></div>
-        <div class="billing-toggle reveal delay-1" role="group" aria-label="Billing period">
-          <button class="billing-option active" data-period="monthly">Monthly</button>
-          <button class="billing-option" data-period="yearly">Yearly <span>Save 25%</span></button>
+        <div class="section-heading centered reveal"><span class="eyebrow">Тарифы</span><h2>Выберите <span>свой план</span></h2><p>Начните бесплатно и переходите на расширенный план, когда будете готовы.</p></div>
+        <div class="billing-toggle reveal">
+          <button class="billing-btn active" data-period="monthly">Месяц</button><button class="billing-btn" data-period="yearly">Год</button><span>Экономия до 20%</span>
         </div>
-
         <div class="pricing-grid">
-          <article class="price-card reveal">
-            <span class="price-label">FREE</span><h3>Free</h3><p>For users who want to try FlowAI.</p><div class="price"><strong>$0</strong><span>/ month</span></div>
-            <a class="button button-ghost full-width" href="#cta">Get started</a>
-            <ul><li>50 tasks</li><li>Basic AI</li><li>Basic analytics</li><li>1 workspace</li></ul>
-          </article>
-
-          <article class="price-card popular reveal delay-1">
-            <div class="popular-badge">Most popular</div><span class="price-label">PRO</span><h3>Pro</h3><p>For people who want a smarter workflow.</p><div class="price"><strong data-monthly="$12" data-yearly="$9">$12</strong><span>/ month</span></div>
-            <a class="button button-primary full-width" href="#cta">Start Pro</a>
-            <ul><li>Unlimited tasks</li><li>Advanced AI</li><li>Full analytics</li><li>Automations</li><li>Unlimited workspaces</li><li>Priority support</li></ul>
-          </article>
-
-          <article class="price-card reveal delay-2">
-            <span class="price-label">TEAM</span><h3>Team</h3><p>For teams building better habits together.</p><div class="price"><strong>$29</strong><span>/ user / month</span></div>
-            <a class="button button-ghost full-width" href="#cta">Start team</a>
-            <ul><li>Everything in Pro</li><li>Team collaboration</li><li>Shared dashboards</li><li>Admin controls</li><li>Advanced permissions</li></ul>
-          </article>
+          <article class="price-card reveal"><div class="price-top"><span class="plan-name">STARTER</span><p>Для личных задач и небольших проектов.</p></div><div class="price"><span class="currency">$</span><b data-month="0" data-year="0">0</b><span>/ месяц</span></div><ul><li>До 3 проектов</li><li>До 5 пользователей</li><li>Базовая аналитика</li><li>Управление задачами</li></ul><button class="btn btn-secondary full-width">Начать бесплатно</button></article>
+          <article class="price-card featured reveal"><div class="popular">Популярный</div><div class="price-top"><span class="plan-name">PRO</span><p>Для растущих команд и профессионалов.</p></div><div class="price"><span class="currency">$</span><b data-month="19" data-year="15">19</b><span>/ месяц</span></div><ul><li>Неограниченные проекты</li><li>До 20 пользователей</li><li>Расширенная аналитика</li><li>Все интеграции</li><li>Приоритетная поддержка</li></ul><button class="btn btn-primary full-width">Попробовать PRO</button></article>
+          <article class="price-card reveal"><div class="price-top"><span class="plan-name">BUSINESS</span><p>Для компаний и больших команд.</p></div><div class="price"><span class="currency">$</span><b data-month="49" data-year="39">49</b><span>/ месяц</span></div><ul><li>Неограниченные проекты</li><li>Неограниченные пользователи</li><li>Расширенная аналитика</li><li>Корпоративные функции</li><li>Приоритетная поддержка</li></ul><button class="btn btn-secondary full-width">Выбрать Business</button></article>
         </div>
       </div>
     </section>
 
-    <section class="section testimonials-section" id="reviews">
+    <section class="section testimonials">
       <div class="container">
-        <div class="section-heading reveal"><span class="section-kicker">06 / REVIEWS</span><h2>Loved by people<br>who <span>get things done.</span></h2></div>
+        <div class="section-heading centered reveal"><span class="eyebrow">Отзывы</span><h2>Команды уже работают <span>эффективнее</span></h2></div>
         <div class="testimonial-grid">
-          <article class="testimonial reveal"><div class="stars">★★★★★</div><p>“FlowAI completely changed how I plan my week. I spend less time organizing and more time actually working.”</p><div class="person"><span class="avatar">JM</span><div><strong>Jordan Miller</strong><small>Product Designer · NOVA</small></div></div></article>
-          <article class="testimonial reveal delay-1"><div class="stars">★★★★★</div><p>“Finally, a productivity tool that doesn't feel like another task itself.”</p><div class="person"><span class="avatar avatar-blue">SK</span><div><strong>Sam Kim</strong><small>Founder · LUMA</small></div></div></article>
-          <article class="testimonial reveal delay-2"><div class="stars">★★★★★</div><p>“The AI planning is ridiculously useful. It understands what actually matters.”</p><div class="person"><span class="avatar avatar-green">RT</span><div><strong>Riley Taylor</strong><small>Engineering Lead · ARC</small></div></div></article>
+          <article class="testimonial reveal"><div class="quote">“</div><div class="stars">★★★★★</div><p>FlowTask помог нам наконец собрать все задачи команды в одном месте. Мы стали быстрее закрывать проекты и практически перестали пропускать дедлайны.</p><div class="reviewer"><span class="avatar big a2">MS</span><div><b>Maria Stein</b><small>Product Lead · Lumio</small></div></div></article>
+          <article class="testimonial reveal"><div class="quote">“</div><div class="stars">★★★★★</div><p>Интерфейс настолько понятный, что команда освоила его за один день. Особенно нравится аналитика — теперь прогресс проекта виден сразу.</p><div class="reviewer"><span class="avatar big a1">AK</span><div><b>Alex Kim</b><small>Founder · Nova</small></div></div></article>
+          <article class="testimonial reveal"><div class="quote">“</div><div class="stars">★★★★★</div><p>Мы заменили несколько разрозненных инструментов одним FlowTask. Стало меньше переключений и намного больше концентрации на работе.</p><div class="reviewer"><span class="avatar big a3">JD</span><div><b>James Davis</b><small>CTO · Vertex</small></div></div></article>
         </div>
       </div>
     </section>
 
-    <section class="section faq-section" id="faq">
-      <div class="container faq-layout">
-        <div class="section-heading reveal"><span class="section-kicker">07 / FAQ</span><h2>Questions?<br><span>We've got answers.</span></h2><p>Everything you need to know before getting started.</p></div>
-        <div class="faq-list reveal delay-1">
-          <div class="faq-item active"><button class="faq-question" aria-expanded="true"><span>What is FlowAI?</span><b>×</b></button><div class="faq-answer"><p>FlowAI is an AI-powered productivity workspace that brings tasks, planning, automation and analytics together in one place.</p></div></div>
-          <div class="faq-item"><button class="faq-question" aria-expanded="false"><span>Is there a free plan?</span><b>+</b></button><div class="faq-answer"><p>Yes. The Free plan includes 50 tasks, basic AI, basic analytics and one workspace.</p></div></div>
-          <div class="faq-item"><button class="faq-question" aria-expanded="false"><span>Can I cancel anytime?</span><b>+</b></button><div class="faq-answer"><p>Yes. There are no long-term contracts. You can cancel your paid plan whenever you want.</p></div></div>
-          <div class="faq-item"><button class="faq-question" aria-expanded="false"><span>Does FlowAI use AI to manage my tasks?</span><b>+</b></button><div class="faq-answer"><p>Yes. FlowAI can analyze priorities and deadlines and suggest a realistic schedule for your day.</p></div></div>
-          <div class="faq-item"><button class="faq-question" aria-expanded="false"><span>Can I use FlowAI with my team?</span><b>+</b></button><div class="faq-answer"><p>Yes. Team includes collaboration, shared dashboards, admin controls and advanced permissions.</p></div></div>
-          <div class="faq-item"><button class="faq-question" aria-expanded="false"><span>Is my data secure?</span><b>+</b></button><div class="faq-answer"><p>FlowAI is designed with privacy and secure access in mind. This portfolio demo does not connect to a real backend or store submitted data.</p></div></div>
+    <section class="section faq" id="faq">
+      <div class="container faq-grid">
+        <div class="faq-intro reveal"><span class="eyebrow">FAQ</span><h2>Часто задаваемые <span>вопросы</span></h2><p>Не нашли ответ? Напишите нашей команде поддержки — мы обязательно поможем.</p><a href="#cta" class="text-link">Связаться с нами →</a></div>
+        <div class="faq-list reveal reveal-delay">
+          <details open><summary>Есть ли бесплатный тариф?<span>+</span></summary><p>Да. Starter полностью бесплатен и подходит для небольших проектов, личных задач и знакомства с FlowTask.</p></details>
+          <details><summary>Нужна ли банковская карта?<span>+</span></summary><p>Нет. Для начала работы и 14-дневного пробного периода банковская карта не требуется.</p></details>
+          <details><summary>Можно ли пригласить команду?<span>+</span></summary><p>Да, вы можете приглашать участников в рабочее пространство и распределять между ними задачи.</p></details>
+          <details><summary>Какие интеграции поддерживаются?<span>+</span></summary><p>FlowTask рассчитан на подключение популярных рабочих сервисов через интеграции и API.</p></details>
+          <details><summary>Можно ли отменить подписку?<span>+</span></summary><p>Да. Подписку можно отменить в любой момент, а доступ останется активным до конца оплаченного периода.</p></details>
+          <details><summary>Насколько защищены мои данные?<span>+</span></summary><p>Мы используем современные практики защиты данных, разграничение доступа и безопасную обработку информации.</p></details>
         </div>
       </div>
     </section>
 
-    <section class="section cta-section" id="cta">
-      <div class="container">
-        <div class="cta-card reveal">
-          <div class="cta-glow"></div>
-          <span class="section-kicker">START TODAY</span>
-          <h2>Your better workflow<br><span>starts today.</span></h2>
-          <p>Join thousands of people building better habits with FlowAI.</p>
-          <form class="signup-form" id="signupForm" novalidate>
-            <div class="input-wrap"><label class="sr-only" for="email">Email address</label><input id="email" name="email" type="email" placeholder="Enter your email" autocomplete="email" required><span class="input-icon">↗</span></div>
-            <button class="button button-primary" type="submit">Start for free <span>↗</span></button>
-          </form>
-          <p class="form-note" id="formNote">No credit card required.</p>
-        </div>
-      </div>
+    <section class="cta-section section" id="cta">
+      <div class="cta-glow"></div><div class="container cta-content reveal"><span class="eyebrow">Начните сегодня</span><h2>Готовы вывести свою продуктивность <span>на новый уровень?</span></h2><p>Присоединяйтесь к тысячам команд, которые уже используют FlowTask каждый день.</p><a class="btn btn-white btn-lg" href="#pricing">Начать бесплатно <span>→</span></a><small>14 дней бесплатно · Без банковской карты</small></div>
+      <div class="shape shape-a"></div><div class="shape shape-b"></div><div class="shape shape-c"></div>
     </section>
   </main>
 
   <footer class="footer">
     <div class="container footer-grid">
-      <div class="footer-brand"><a class="brand" href="#top"><span class="brand-mark"><span></span></span><span>FlowAI</span></a><p>Work smarter. Finish more.</p></div>
-      <div><h4>Product</h4><a href="#features">Features</a><a href="#features">AI Assistant</a><a href="#analytics">Analytics</a><a href="#pricing">Pricing</a></div>
-      <div><h4>Company</h4><a href="#top">About</a><a href="#top">Careers</a><a href="#cta">Contact</a></div>
-      <div><h4>Resources</h4><a href="#top">Documentation</a><a href="#top">Blog</a><a href="#faq">FAQ</a></div>
-      <div><h4>Legal</h4><a href="#top">Privacy</a><a href="#top">Terms</a><a href="#top">Security</a></div>
+      <div class="footer-brand"><a class="logo" href="#top"><span class="logo-mark"><span></span><span></span><span></span></span><span>FlowTask</span></a><p>Пространство, в котором команды превращают планы в результат.</p><div class="socials"><a href="#" aria-label="GitHub">GH</a><a href="#" aria-label="Twitter/X">𝕏</a><a href="#" aria-label="LinkedIn">in</a></div></div>
+      <div><h4>Product</h4><a href="#features">Возможности</a><a href="#pricing">Тарифы</a><a href="#">Интеграции</a><a href="#">Обновления</a></div>
+      <div><h4>Company</h4><a href="#">О компании</a><a href="#">Блог</a><a href="#">Карьера</a><a href="#">Контакты</a></div>
+      <div><h4>Resources</h4><a href="#">Документация</a><a href="#">Помощь</a><a href="#faq">FAQ</a><a href="#">API</a></div>
+      <div><h4>Legal</h4><a href="#">Политика конфиденциальности</a><a href="#">Условия использования</a></div>
     </div>
-    <div class="container footer-bottom"><span>© 2026 FlowAI. All rights reserved.</span><span>Built for better work.</span></div>
+    <div class="container footer-bottom"><span>© 2026 FlowTask. Все права защищены.</span><span>Made for focused teams.</span></div>
   </footer>
-
-  <div class="custom-cursor" id="cursor" aria-hidden="true"></div>
-  <div class="custom-cursor-ring" id="cursorRing" aria-hidden="true"></div>
+  <button class="back-top" id="back-top" aria-label="Вернуться наверх">↑</button>
   <script src="script.js"></script>
 </body>
 </html>
